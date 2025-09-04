@@ -1,0 +1,30 @@
+{
+    "display": {
+        "title": {
+            "text": "高麗菜包...兔乃?"
+        },
+        "description": {
+            "text": "好像要用兔乃的肉來做"
+        },
+        "icon": {
+            "item": "apple",
+            "nbt":"{CustomModelData:14}"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "minecraft:apple",
+                    "nbt":"{CustomModelData:14}"
+                }
+            }
+        }
+    },
+    "parent": "ad:2-2"
+    }

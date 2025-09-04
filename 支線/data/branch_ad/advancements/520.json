@@ -1,0 +1,39 @@
+{
+    "display": {
+        "title": {
+            "text": "蒐集完成"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "minecraft:carrot",
+            "nbt":"{CustomModelData:1}"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:carrot",
+                        "nbt":"{CustomModelData:1}",
+                        "count": {
+                            "min": 3,
+                            "max": 64
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "branch:trigger/5/520_end"
+    },
+    "parent": "branch_ad:514"
+}

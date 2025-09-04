@@ -1,0 +1,10 @@
+execute at @a[tag=!talking,scores={health_percent=21}] run function player:detect/consume/21
+execute at @a[tag=!talking,scores={health_percent=22}] run function player:detect/consume/22
+execute at @a[tag=!talking,scores={health_percent=23}] run function player:detect/consume/23
+execute at @a[tag=!talking,scores={health_percent=24}] run function player:detect/consume/24
+execute at @a[tag=!talking,scores={health_percent=25}] run function player:detect/consume/25
+execute at @a[tag=!talking,scores={health_percent=26}] run function player:detect/consume/26
+execute at @a[tag=!talking,scores={health_percent=27}] run function player:detect/consume/27
+execute at @a[tag=!talking,scores={health_percent=28}] run function player:detect/consume/28
+execute at @a[tag=!talking,scores={health_percent=29}] run function player:detect/consume/29
+execute at @a[tag=!talking,scores={health_percent=30}] run function player:detect/consume/30

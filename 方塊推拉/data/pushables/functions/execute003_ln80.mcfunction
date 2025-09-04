@@ -1,0 +1,2 @@
+summon armor_stand ~ ~ ~ {Tags:["Disguise", "New"], Marker:1b, Invisible:1b, Invulnerable:1b, NoGravity:1b, Passengers:[{id:"falling_block", Time:1b, NoGravity:1b, BlockState:{Name:"minecraft:magma_block"}, Tags:["FakeBlock"]}]}
+scoreboard players set @s hot 1

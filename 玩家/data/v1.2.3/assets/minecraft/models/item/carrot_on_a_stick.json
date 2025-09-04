@@ -1,0 +1,34 @@
+	{	"credit": "Made By DreamCity",
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "item/carrot_on_a_stick"
+    },
+        "overrides": [
+                {"predicate": {"custom_model_data":1}, "model":"item/skills/fire_ball_1"},
+				{"predicate": {"custom_model_data":2}, "model": "item/skills/fire_ball_2"},
+				{"predicate": {"custom_model_data":3}, "model": "item/skills/fire_ball_3"},
+				{"predicate": {"custom_model_data":4}, "model": "item/skills/ice_cube_1"},
+				{"predicate": {"custom_model_data":5}, "model": "item/skills/ice_cube_2"},
+				{"predicate": {"custom_model_data":6}, "model": "item/skills/ice_cube_3"},
+				{"predicate": {"custom_model_data":6}, "model": "item/skills/ice_cube_3"},
+				{"predicate": {"custom_model_data":7}, "model": "item/cmd/hoe"},
+				{"predicate": {"custom_model_data":8}, "model": "item/cmd/sprinklers"},
+				{"predicate": {"custom_model_data":9}, "model": "item/cmd/harmer"},
+				{"predicate": {"custom_model_data":10}, "model": "item/cmd/reel"},
+				{"predicate": {"custom_model_data":11}, "model": "item/cmd/open_reel"},
+				{"predicate": {"custom_model_data":12}, "model": "item/map"},
+				{"predicate": {"custom_model_data":99}, "model": "item/cmd/open_reel"},
+				{"predicate": {"custom_model_data":1001}, "model": "item/cmd/chat"},
+				{"predicate": {"custom_model_data":1002}, "model": "item/cmd/task"},
+				{"predicate": {"custom_model_data":1003}, "model": "item/cmd/next"},
+				{"predicate": {"custom_model_data":1004}, "model": "item/cmd/end"},
+				{"predicate": {"custom_model_data":1005}, "model": "item/cmd/accept"},
+				{"predicate": {"custom_model_data":1006}, "model": "item/cmd/reduce"},
+				{"predicate": {"custom_model_data":1007}, "model": "item/cmd/trade"},
+				{"predicate": {"custom_model_data":1008}, "model": "item/cmd/task_2"},
+				{"predicate": {"custom_model_data":1011}, "model": "item/gift/cow"},
+				{"predicate": {"custom_model_data":1012}, "model": "item/gift/wolf"},
+				{"predicate": {"custom_model_data":1013}, "model": "item/gift/tako"},
+				{"predicate": {"custom_model_data":1014}, "model": "item/gift/black_cat"}
+				]	
+}

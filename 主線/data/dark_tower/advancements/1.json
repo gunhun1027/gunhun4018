@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "高塔門鎖",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "iron_sword"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-466,
+						"max":-441
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":97,
+						"max":125
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/3/306"
+    },
+    "parent": "dark_tower:root"
+}

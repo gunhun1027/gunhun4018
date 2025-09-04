@@ -1,0 +1,19 @@
+{	
+    "parent": "builtin/entity",
+    "textures": {
+        "particle": "block/dark_oak_planks",
+        "layer0": "entity/shield"
+    },
+        "overrides": [
+                {"predicate": {"custom_model_data":1}, "model": "item/shield/1"},
+				{"predicate": {"custom_model_data":2}, "model": "item/shield/2"},
+				{"predicate": {"custom_model_data":3}, "model": "item/shield/3"},
+				{"predicate": {"custom_model_data":4}, "model": "item/shield/4"},
+				{"predicate": {"custom_model_data":5}, "model": "item/shield/5"},
+                {"predicate": {"custom_model_data":1,"blocking": 1}, "model": "item/shield/1-1"},
+                {"predicate": {"custom_model_data":2,"blocking": 1}, "model": "item/shield/2-1"},
+                {"predicate": {"custom_model_data":3,"blocking": 1}, "model": "item/shield/3-1"},
+                {"predicate": {"custom_model_data":4,"blocking": 1}, "model": "item/shield/4-1"},
+                {"predicate": {"custom_model_data":5,"blocking": 1}, "model": "item/shield/5-1"}
+			]			
+}

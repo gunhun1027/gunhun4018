@@ -1,0 +1,21 @@
+{
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:player_interacted_with_entity",
+            "conditions": {
+                "item": {
+                    "item": "minecraft:carrot_on_a_stick",
+                    "nbt": "{CustomModelData:1006}"
+                },
+                "entity": {
+                    "type": "minecraft:villager",
+                    "nbt": "{Tags:['NPC']}"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "npc:back/no"
+    },
+    "parent": "advancement:root"
+}

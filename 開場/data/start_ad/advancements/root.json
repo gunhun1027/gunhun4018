@@ -1,0 +1,42 @@
+{
+    "display": {
+        "title": {
+            "text": "請選擇角色！"
+        },
+        "description": {
+            "text": "角色數字並不影響"
+        },
+        "icon": {
+            "item": "carrot"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true,
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":124,
+						"max":135
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":957,
+						"max":968
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "start:player_set"
+    }
+}

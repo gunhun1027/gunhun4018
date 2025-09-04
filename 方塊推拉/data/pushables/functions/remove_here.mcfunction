@@ -1,0 +1,5 @@
+kill @e[type=minecraft:armor_stand,tag=Pushable,distance=..1]
+kill @e[type=minecraft:armor_stand,tag=Physics,distance=..1]
+kill @e[type=minecraft:armor_stand,tag=Disguise,distance=..1]
+kill @e[type=minecraft:falling_block,tag=FakeBlock,distance=..1]
+kill @e[type=minecraft:shulker,tag=SolidBlock,distance=..1]

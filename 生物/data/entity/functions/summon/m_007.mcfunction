@@ -1,0 +1,2 @@
+
+summon polar_bear ~ ~ ~ {Tags:["mon","m_007"],AngerTime:2147483647,CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l棕熊","color":"aqua"}]',Health:60f,Attributes:[{Name:generic.max_health,Base:60f},{Name:generic.attack_damage,Base:20},{Name:generic.movement_speed,Base:0.3f}],DeathLootTable:"loot:mobs/m_007"}

@@ -1,0 +1,39 @@
+{
+    "display": {
+        "title": {
+            "text": "獲取狼牙"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "diamond",
+            "nbt":"{CustomModelData:1}"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:diamond",
+                        "nbt":"{No:D06}",
+                        "count": {
+                            "min": 16,
+                            "max": 64
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/1/125_end"
+    },
+    "parent": "advancement:root"
+}

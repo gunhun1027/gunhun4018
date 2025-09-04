@@ -1,0 +1,2 @@
+
+summon skeleton ~ ~ ~ {Tags:["mon"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l骷髏亡靈","color":"aqua"}]',Health:15f,Attributes:[{Name:generic.max_health,Base:15f},{Name:generic.attack_damage,Base:20},{Name:generic.movement_speed,Base:0.5f}],DeathLootTable:"loot:mobs/m_009"}

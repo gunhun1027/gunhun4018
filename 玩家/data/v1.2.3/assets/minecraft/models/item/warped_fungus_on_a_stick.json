@@ -1,0 +1,17 @@
+	{	"credit": "Made By DreamCity",
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "item/warped_fungus_on_a_stick"
+    },
+        "overrides": [
+				{"predicate": {"custom_model_data":1}, "model": "item/cmd/wood_sword"},
+				{"predicate": {"custom_model_data":2}, "model": "item/cmd/knight_sword"},
+				{"predicate": {"custom_model_data":3}, "model": "item/cmd/forest_sword"},
+				{"predicate": {"custom_model_data":4}, "model": "item/cmd/wolf_sword"},
+                {"predicate": {"custom_model_data":5}, "model": "item/cmd/wolf_king"},
+				{"predicate": {"custom_model_data":6}, "model": "item/cmd/pirate_sword"},
+				{"predicate": {"custom_model_data":7}, "model": "item/cmd/greedy_sword"},
+				{"predicate": {"custom_model_data":8}, "model": "item/cmd/ocean_sword"},
+				{"predicate": {"custom_model_data":9}, "model": "item/cmd/sword_of_yuri"}
+				]	
+}

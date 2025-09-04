@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "海盜船！",
+            "color": "white"
+        },
+        "description": {
+            "text": "直接上船...不是聰明的辦法..."
+        },
+        "icon": {
+            "item": "oak_boat"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-58,
+						"max":-29
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":58,
+						"max":87
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/1/138"
+    },
+    "parent": "knight:pirate_1"
+}

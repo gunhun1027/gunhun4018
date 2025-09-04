@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "疾跑",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "spruce_planks"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-879,
+						"max":-860
+					},
+					"y":{
+						"min":222,
+						"max":256
+					},
+					"z":{
+						"min":-35,
+						"max":-18
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/3/327"
+    },
+    "parent": "dark_tower:7"
+}

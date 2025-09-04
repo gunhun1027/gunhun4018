@@ -1,0 +1,2 @@
+
+summon pillager ~ ~ ~ {HandItems:[{},{id:"crossbow",Count:1b}],HandDropChances:[0f,0f],Tags:["mon"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l弓型魔物","color":"gold"}]',Health:20f,Attributes:[{Name:generic.max_health,Base:20f},{Name:generic.attack_damage,Base:30},{Name:generic.movement_speed,Base:0.3f}],DeathLootTable:"loot:mobs/m_019"}

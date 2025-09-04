@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "旁觀",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "ender_eye"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+            }
+        },
+    "rewards": {
+        "function": "start:other"
+    },
+    "parent": "start_ad:4"
+}

@@ -1,0 +1,24 @@
+{
+    "display": {
+        "title": {
+            "text": "漁村",
+            "color": "white"
+        },
+        "description": {
+            "text": "解救村民"
+        },
+        "icon": {
+            "item": "carrot"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false,
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+        }
+    }
+}

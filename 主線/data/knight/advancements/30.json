@@ -1,0 +1,39 @@
+{
+    "display": {
+        "title": {
+            "text": "鍛造成功"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "warped_fungus_on_a_stick",
+            "nbt":"{CustomModelData:2}"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:warped_fungus_on_a_stick",
+                        "nbt":"{CustomModelData:2}",
+                        "count": {
+                            "min": 1,
+                            "max": 64
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/0/031"
+    },
+    "parent": "advancement:root"
+}

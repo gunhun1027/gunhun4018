@@ -1,0 +1,42 @@
+{
+    "display": {
+        "title": {
+            "text": "村莊"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "fishing_rod"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-39,
+						"max":104
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":124,
+						"max":207
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "bgm:village"
+    },
+    "parent": "bgm_ad:root"
+}

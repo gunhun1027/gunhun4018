@@ -1,0 +1,10 @@
+execute at @a[tag=!talking,scores={health_percent=71}] run function player:detect/consume/71
+execute at @a[tag=!talking,scores={health_percent=72}] run function player:detect/consume/72
+execute at @a[tag=!talking,scores={health_percent=73}] run function player:detect/consume/73
+execute at @a[tag=!talking,scores={health_percent=74}] run function player:detect/consume/74
+execute at @a[tag=!talking,scores={health_percent=75}] run function player:detect/consume/75
+execute at @a[tag=!talking,scores={health_percent=76}] run function player:detect/consume/76
+execute at @a[tag=!talking,scores={health_percent=77}] run function player:detect/consume/77
+execute at @a[tag=!talking,scores={health_percent=78}] run function player:detect/consume/78
+execute at @a[tag=!talking,scores={health_percent=79}] run function player:detect/consume/79
+execute at @a[tag=!talking,scores={health_percent=80}] run function player:detect/consume/80

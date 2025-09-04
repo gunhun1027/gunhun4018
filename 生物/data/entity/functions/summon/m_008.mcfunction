@@ -1,0 +1,1 @@
+summon slime ~ ~ ~ {Tags:["mon"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l 史萊姆","color":"white"}]',Health:10f,Attributes:[{Name:generic.max_health,Base:10f},{Name:generic.attack_damage,Base:5},{Name:generic.movement_speed,Base:0.2f}],DeathLootTable:"loot:mobs/m_008"}

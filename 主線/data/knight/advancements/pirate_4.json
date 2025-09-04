@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "來吧...少年",
+            "color": "white"
+        },
+        "description": {
+            "text": "他沒有藏任何的寶藏"
+        },
+        "icon": {
+            "item": "trapped_chest"
+        },
+        "frame": "challenge",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-187,
+						"max":-127
+					},
+					"y":{
+						"min":0,
+						"max":100
+					},
+					"z":{
+						"min":95,
+						"max":114
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/1/142"
+    },
+    "parent": "knight:pirate_3"
+}

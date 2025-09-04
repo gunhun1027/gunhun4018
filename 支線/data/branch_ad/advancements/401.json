@@ -1,0 +1,24 @@
+{
+    "display": {
+        "title": {
+            "text": "詩人旅途"
+        },
+        "description": {
+            "text": "吟遊詩人似乎有段故事。"
+        },
+        "icon": {
+            "item": "minecraft:carrot_on_a_stick",
+            "nbt":"{CustomModelData:1008}"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location"
+    }
+    },
+    "parent": "branch_ad:root"
+}

@@ -1,0 +1,143 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "fishing:sea_loot",
+          "conditions": [
+            {
+              "condition": "minecraft:inverted",
+              "term": {
+                "condition": "minecraft:location_check",
+                "predicate": {
+                  "position": {
+                    "x": {
+                      "min": -11,
+                      "max": -91
+                    },
+                    "y": {
+                      "min": 0,
+                      "max": 256
+                    },
+                    "z": {
+                      "min": 49,
+                      "max": 222
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "fishing:lake_loot",
+          "weight": 1,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "position": {
+                  "x": {
+                    "min": 84,
+                    "max": 147
+                  },
+                  "y": {
+                    "min": 0,
+                    "max": 256
+                  },
+                  "z": {
+                    "min": 187,
+                    "max": 241
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "fishing:sea_loot",
+          "conditions": [
+            {
+              "condition": "minecraft:inverted",
+              "term": {
+                "condition": "minecraft:location_check",
+                "predicate": {
+                  "position": {
+                    "x": {
+                      "min": -400,
+                      "max": -349
+                    },
+                    "y": {
+                      "min": 0,
+                      "max": 256
+                    },
+                    "z": {
+                      "min": -12,
+                      "max": 39
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "fishing:lake_loot",
+          "weight": 1,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "position": {
+                  "x": {
+                    "min": -406,
+                    "max": -383
+                  },
+                  "y": {
+                    "min": 0,
+                    "max": 256
+                  },
+                  "z": {
+                    "min": -46,
+                    "max": -21
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "fishing:lake_loot",
+          "weight": 1,
+          "conditions": [
+            {
+              "condition": "minecraft:location_check",
+              "predicate": {
+                "position": {
+                  "x": {
+                    "min": -474,
+                    "max": -449
+                  },
+                  "y": {
+                    "min": 0,
+                    "max": 256
+                  },
+                  "z": {
+                    "min": 76,
+                    "max": 123
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

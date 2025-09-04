@@ -1,0 +1,2 @@
+
+summon ravager ~ ~ ~ {Tags:["m_017"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l魔牛","color":"red"}]',Health:150f,Attributes:[{Name:generic.max_health,Base:150f},{Name:generic.attack_damage,Base:20},{Name:generic.movement_speed,Base:0.3f}],DeathLootTable:"loot:mobs/m_017"}

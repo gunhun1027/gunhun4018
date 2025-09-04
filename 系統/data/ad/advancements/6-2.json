@@ -1,0 +1,23 @@
+{
+    "display": {
+        "title": {
+            "text": "獄髓"
+        },
+        "description": {
+            "text": "瘋子。"
+        },
+        "icon": {
+            "item": "netherite_ingot"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+            }
+        },
+    "parent": "ad:6-1"
+    }

@@ -1,0 +1,103 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot",
+          "weight": 60,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomModelData:6,No:D15}"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "§f§l三文魚"
+            },
+            {
+              "function": "minecraft:set_lore",
+              "lore": ["§9[素材§9]","§8肉質鮮美，營養豐富！","§8被譽為冰海之皇的頂級食材"]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomModelData:7,No:D16}"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "§6§l鱈魚"
+            },
+			{
+			  "function": "minecraft:set_lore",
+			  "lore": ["§9[素材§9]","§8其實不太確定是哪個品種...","§8但依然能做成料理！"]
+			}
+          ]
+        },        {
+          "type": "minecraft:item",
+          "name": "minecraft:paper",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomModelData:4,No:A04}"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "§c§l海盜"
+            },
+			{
+			  "function": "minecraft:set_lore",
+			  "lore": ["§9[物品§9]","",""]
+			}
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:paper",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomModelData:4,No:A06}"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "§c§l經驗"
+            },
+			{
+			  "function": "minecraft:set_lore",
+			  "lore": ["§9[物品§9]","",""]
+			}
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:carrot",
+          "weight": 20,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomModelData:9,No:D18}"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "§b§l海鱸魚"
+            },
+            {
+              "function": "minecraft:set_lore",
+              "lore": ["§9[素材§9]","§8他像是鮪魚，但是加了一個黑字","§8不能做成壽司"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

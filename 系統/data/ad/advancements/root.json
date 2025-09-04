@@ -1,0 +1,23 @@
+{
+    "display": {
+        "title": {
+            "text": "成就列表"
+        },
+        "description": {
+            "text": "可以的話，挑戰看看吧！"
+        },
+        "icon": {
+            "item": "paper"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false,
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+"criteria": {
+    "1": {
+        "trigger": "minecraft:location"
+    }
+}
+}

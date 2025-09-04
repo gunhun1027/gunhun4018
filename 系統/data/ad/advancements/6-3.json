@@ -1,0 +1,23 @@
+{
+    "display": {
+        "title": {
+            "text": "11號公車"
+        },
+        "description": {
+            "text": "打倒最終boss後，徒步走回王城"
+        },
+        "icon": {
+            "item": "iron_boots"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+            }
+        },
+    "parent": "ad:6-2"
+    }

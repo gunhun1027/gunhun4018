@@ -1,0 +1,27 @@
+{
+    "display": {
+        "title": {
+            "text": "p2",
+            "color": "blue"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "iron_sword"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+            }
+        },
+    "rewards": {
+        "function": "start:p2"
+    },
+    "parent": "start_ad:1"
+}

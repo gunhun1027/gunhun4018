@@ -1,0 +1,32 @@
+{
+    "display": {
+        "title": {
+            "text": "狼群之首"
+        },
+        "description": {
+            "text": "製作一把狼王"
+        },
+        "icon": {
+            "item": "warped_fungus_on_a_stick",
+            "nbt":"{CustomModelData:5}"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:warped_fungus_on_a_stick",
+                        "nbt":"{CustomModelData:5}"
+                    }
+                ]
+            }
+        }
+    },
+    "parent": "ad:root"
+    }

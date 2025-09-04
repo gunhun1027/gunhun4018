@@ -1,0 +1,21 @@
+
+kill @e[tag=boss2]
+
+##召喚
+##1
+execute unless entity @a[tag=p2] run summon iron_golem ~ ~5 ~ {DeathLootTable:"loot:mobs/boss2",Health:600f,Silent:1,PersistenceRequired:1,ActiveEffects:[{Id:14b,Amplifier:0b,Duration:2000000000,ShowParticles:0b}],Attributes:[{Name:generic.max_health,Base:600f},{Name:generic.attack_damage,Base:0},{Name:generic.movement_speed,Base:0.25f},{Name:generic.knockback_resistance,Base:0.8f}],Tags:["boss2","main"]}
+##2
+execute if entity @a[tag=p2] run execute unless entity @a[tag=p3] run summon iron_golem ~ ~5 ~ {DeathLootTable:"loot:mobs/boss2",Health:800f,Silent:1,PersistenceRequired:1,ActiveEffects:[{Id:14b,Amplifier:0b,Duration:2000000000,ShowParticles:0b}],Attributes:[{Name:generic.max_health,Base:800f},{Name:generic.attack_damage,Base:0},{Name:generic.movement_speed,Base:0.25f},{Name:generic.knockback_resistance,Base:0.8f}],Tags:["boss2","main"]}
+##3
+execute if entity @a[tag=p3] run execute unless entity @a[tag=p4] run summon iron_golem ~ ~5 ~ {DeathLootTable:"loot:mobs/boss2",Health:1000f,Silent:1,PersistenceRequired:1,ActiveEffects:[{Id:14b,Amplifier:0b,Duration:2000000000,ShowParticles:0b}],Attributes:[{Name:generic.max_health,Base:1000f},{Name:generic.attack_damage,Base:0},{Name:generic.movement_speed,Base:0.25f},{Name:generic.knockback_resistance,Base:0.8f}],Tags:["boss2","main"]}
+##4
+execute if entity @a[tag=p4] run summon iron_golem ~ ~5 ~ {DeathLootTable:"loot:mobs/boss2",Health:1000f,Silent:1,PersistenceRequired:1,ActiveEffects:[{Id:14b,Amplifier:0b,Duration:2000000000,ShowParticles:0b}],Attributes:[{Name:generic.max_health,Base:1000f},{Name:generic.attack_damage,Base:1},{Name:generic.movement_speed,Base:0.3f},{Name:generic.knockback_resistance,Base:1f}],Tags:["boss2","main"]}
+
+##盔甲架
+summon armor_stand ~ ~1 ~-5.2 {DisabledSlots:4144959,Pose:{RightArm:[0f,0f,0f],LeftArm:[0f,0f,0f]},Rotation:[0f,0f],Invisible:1b,Invulnerable:1b,PersistenceRequired:1b,NoGravity:1b,ShowArms:1b,Marker:1b,ArmorItems:[{},{},{},{id:"golden_shovel",tag:{CustomModelData:2007},Count:1b}],HandItems:[{id:"golden_shovel",tag:{CustomModelData:0},Count:1b},{id:"golden_shovel",tag:{CustomModelData:0},Count:1b}],Tags:["boss2_head","boss2"]}
+summon armor_stand ~0.4 ~1.4 ~-5.6 {DisabledSlots:4144959,Pose:{RightArm:[0f,0f,0f],LeftArm:[0f,0f,0f]},Rotation:[0f,0f],Invisible:1b,Invulnerable:1b,PersistenceRequired:1b,NoGravity:1b,ShowArms:1b,Marker:1b,ArmorItems:[{},{},{},{id:"golden_shovel",tag:{CustomModelData:0},Count:1b}],HandItems:[{id:"golden_shovel",tag:{CustomModelData:2008},Count:1b},{id:"golden_shovel",tag:{CustomModelData:0},Count:1b}],Tags:["boss2_rightarm","boss2"]}
+summon armor_stand ~-0.4 ~1.4 ~-5.6 {DisabledSlots:4144959,Pose:{RightArm:[0f,0f,0f],LeftArm:[0f,0f,0f]},Rotation:[0f,0f],Invisible:1b,Invulnerable:1b,PersistenceRequired:1b,NoGravity:1b,ShowArms:1b,Marker:1b,ArmorItems:[{},{},{},{id:"golden_shovel",tag:{CustomModelData:0},Count:1b}],HandItems:[{id:"golden_shovel",tag:{CustomModelData:0},Count:1b},{id:"golden_shovel",tag:{CustomModelData:2009},Count:1b}],Tags:["boss2_leftarm","boss2"]}
+summon armor_stand ~ ~0.2 ~-6 {DisabledSlots:4144959,Pose:{RightArm:[0f,0f,0f],LeftArm:[0f,0f,0f]},Rotation:[0f,0f],Invisible:1b,Invulnerable:1b,PersistenceRequired:1b,NoGravity:1b,ShowArms:1b,Marker:1b,ArmorItems:[{},{},{},{id:"golden_shovel",tag:{CustomModelData:2010},Count:1b}],HandItems:[{id:"golden_shovel",tag:{CustomModelData:0},Count:1b},{id:"golden_shovel",tag:{CustomModelData:0},Count:1b}],Tags:["boss2_body","boss2"]}
+summon armor_stand ~ ~ ~-6 {DisabledSlots:4144959,Pose:{RightArm:[0f,0f,0f],LeftArm:[0f,0f,0f]},Rotation:[0f,0f],Invisible:1b,Invulnerable:1b,PersistenceRequired:1b,NoGravity:1b,ShowArms:1b,Marker:1b,ArmorItems:[{},{},{},{id:"golden_shovel",tag:{CustomModelData:0},Count:1b}],HandItems:[{id:"golden_shovel",tag:{CustomModelData:2011},Count:1b},{id:"golden_shovel",tag:{CustomModelData:0},Count:1b}],Tags:["boss2_rightleg","boss2"]}
+summon armor_stand ~ ~ ~-6 {DisabledSlots:4144959,Pose:{RightArm:[0f,0f,0f],LeftArm:[0f,0f,0f]},Rotation:[0f,0f],Invisible:1b,Invulnerable:1b,PersistenceRequired:1b,NoGravity:1b,ShowArms:1b,Marker:1b,ArmorItems:[{},{},{},{id:"golden_shovel",tag:{CustomModelData:0},Count:1b}],HandItems:[{id:"golden_shovel",tag:{CustomModelData:0},Count:1b},{id:"golden_shovel",tag:{CustomModelData:2012},Count:1b}],Tags:["boss2_leftleg","boss2"]}
+

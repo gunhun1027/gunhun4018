@@ -1,0 +1,24 @@
+{
+    "display": {
+        "title": {
+            "text": "獵人試煉"
+        },
+        "description": {
+            "text": "獵人有些需求。"
+        },
+        "icon": {
+            "item": "minecraft:carrot_on_a_stick",
+            "nbt":"{CustomModelData:1008}"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+    }
+    },
+    "parent": "branch_ad:root"
+}

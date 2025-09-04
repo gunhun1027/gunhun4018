@@ -1,0 +1,33 @@
+{
+    "display": {
+        "title": {
+            "text": "石頭貓咪"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "barrier"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true,
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+"criteria": {
+    "1": {
+        "trigger": "minecraft:player_interacted_with_entity",
+        "conditions": {
+            "entity": {
+                "type": "minecraft:villager",
+                "nbt": "{Tags:['m_022']}"
+            }
+        }
+    }
+},
+"rewards": {
+    "function": "system:stone_cat"
+},
+"parent": "stone_cat:10"
+}

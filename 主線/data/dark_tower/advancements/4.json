@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "異教聖壇",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "end_portal_frame"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-840,
+						"max":-818
+					},
+					"y":{
+						"min":222,
+						"max":256
+					},
+					"z":{
+						"min":-87,
+						"max":-70
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/3/315"
+    },
+    "parent": "dark_tower:3"
+}

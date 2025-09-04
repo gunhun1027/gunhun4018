@@ -1,0 +1,103 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "npc/king"
+	},
+	"elements": [
+		{
+			"name": "left-hand",
+			"from": [12, 11, 6],
+			"to": [16, 23, 10],
+			"rotation": {"angle": 0, "axis": "x", "origin": [12, 21.5, 8]},
+			"faces": {
+				"north": {"uv": [11, 13, 12, 16], "texture": "#0"},
+				"east": {"uv": [10, 13, 11, 16], "texture": "#0"},
+				"south": {"uv": [9, 13, 10, 16], "texture": "#0"},
+				"west": {"uv": [8, 13, 9, 16], "texture": "#0"},
+				"up": {"uv": [9, 12, 10, 13], "texture": "#0"},
+				"down": {"uv": [10, 12, 11, 13], "texture": "#0"}
+			}
+		},
+		{
+			"name": "out-left-hand",
+			"from": [11.9, 10.5, 5.9],
+			"to": [16.1, 23.5, 10.1],
+			"rotation": {"angle": 0, "axis": "x", "origin": [12, 21.5, 8]},
+			"faces": {
+				"north": {"uv": [15.25, 13, 16, 16], "texture": "#0"},
+				"east": {"uv": [14.25, 13, 15.25, 16], "texture": "#0"},
+				"south": {"uv": [13, 13, 14, 16], "texture": "#0"},
+				"west": {"uv": [12, 13, 13, 16], "texture": "#0"},
+				"up": {"uv": [13, 12, 13.5, 13], "texture": "#0"},
+				"down": {"uv": [12, 12, 13, 13], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, -180, 0],
+			"translation": [-6, -2, -3.25]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, -180, 0],
+			"translation": [-6, -2, -3.25]
+		},
+		"firstperson_righthand": {
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [61, -180, -6],
+			"translation": [-1.25, 6.25, 3.25],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"ground": {
+			"rotation": [-25, 0, 0],
+			"translation": [0, 5.5, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"head": {
+			"rotation": [0, 180, 0],
+			"translation": [0, -30, 0],
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, -2.75, -6]
+		}
+	},
+	"groups": [
+		{
+			"name": "16",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [0, 1]
+		},
+		{
+			"name": "17",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": []
+		},
+		{
+			"name": "18",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": []
+		},
+		{
+			"name": "19",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": []
+		},
+		{
+			"name": "3",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": []
+		}
+	]
+}

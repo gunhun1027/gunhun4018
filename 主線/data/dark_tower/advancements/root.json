@@ -1,0 +1,40 @@
+{
+    "display": {
+        "title": {
+            "text": "魔法考驗 - 黑塔",
+            "color": "white"
+        },
+        "description": {
+            "text": "未知的魔法高塔"
+        },
+        "icon": {
+            "item": "soul_campfire"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true,
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-821,
+						"max":-778
+					},
+					"y":{
+						"min":222,
+						"max":256
+					},
+					"z":{
+						"min":-90,
+						"max":-65
+					}
+                }
+            }
+        }
+    }
+}

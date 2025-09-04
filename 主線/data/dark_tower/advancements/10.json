@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "聖所指引",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "redstone_lamp"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-1030,
+						"max":-1026
+					},
+					"y":{
+						"min":222,
+						"max":256
+					},
+					"z":{
+						"min":-30,
+						"max":-22
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/3/333"
+    },
+    "parent": "dark_tower:9"
+}

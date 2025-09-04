@@ -1,0 +1,40 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "item/handheld_rod",
+	"textures": {
+		"layer0": "cmd/harmer"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [46, -90, 90],
+			"translation": [-0.5, 0.5, 1.5],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [133, -90, 90],
+			"translation": [-0.5, 0.5, 1.5],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [-70, -83, 28],
+			"translation": [2.75, 3, -3.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [26, -83, 28],
+			"translation": [2.75, 3, -3.25]
+		},
+		"ground": {
+			"translation": [0, 3.5, 0],
+			"scale": [0.7, 0.7, 0.7]
+		},
+		"gui": {
+			"translation": [0, 0.5, 0]
+		},
+		"head": {
+			"translation": [0, 5.25, 0]
+		},
+		"fixed": {
+			"translation": [0, 0.75, 0]
+		}
+	}
+}

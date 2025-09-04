@@ -1,0 +1,26 @@
+{
+    "display": {
+        "title": {
+            "text": "死亡"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "barrier"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "c1": {
+            "trigger": "minecraft:entity_killed_player"
+        }
+    },
+    "rewards": {
+        "function": "player:action/death"
+    },
+    "parent": "player_ad:root"
+}

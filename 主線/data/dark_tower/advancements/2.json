@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "魔力蹤跡",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "iron_sword"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-821,
+						"max":-778
+					},
+					"y":{
+						"min":222,
+						"max":256
+					},
+					"z":{
+						"min":-90,
+						"max":-65
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/3/309"
+    },
+    "parent": "dark_tower:1"
+}

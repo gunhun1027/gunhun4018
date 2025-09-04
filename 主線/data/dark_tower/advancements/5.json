@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "寒冰",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "ice"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-798,
+						"max":-787
+					},
+					"y":{
+						"min":207,
+						"max":220
+					},
+					"z":{
+						"min":-46,
+						"max":-21
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/3/318"
+    },
+    "parent": "dark_tower:4"
+}

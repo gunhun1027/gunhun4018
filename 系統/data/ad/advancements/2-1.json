@@ -1,0 +1,57 @@
+{
+    "display": {
+        "title": {
+            "text": "料理學徒"
+        },
+        "description": {
+            "text": "食用簡易食譜中的所有料理"
+        },
+        "icon": {
+            "item": "apple",
+            "nbt":"{CustomModelData:1}"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "minecraft:apple",
+                    "nbt":"{CustomModelData:1}"
+                }
+            }
+        },
+        "2": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "minecraft:apple",
+                    "nbt":"{CustomModelData:12}"
+                }
+            }
+        },
+        "3": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "minecraft:apple",
+                    "nbt":"{CustomModelData:7}"
+                }
+            }
+        },
+        "4": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "minecraft:apple",
+                    "nbt":"{CustomModelData:5}"
+                }
+            }
+        }
+    },
+    "parent": "ad:root"
+    }

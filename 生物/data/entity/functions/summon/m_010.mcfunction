@@ -1,0 +1,2 @@
+
+summon silverfish ~ ~ ~ {Tags:["mon"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l老鼠","color":"white"}]',Health:5f,Attributes:[{Name:generic.max_health,Base:5f},{Name:generic.attack_damage,Base:10},{Name:generic.movement_speed,Base:0.3f}],DeathLootTable:"loot:mobs/m_010"}

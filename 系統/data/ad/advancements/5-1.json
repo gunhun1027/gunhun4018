@@ -1,0 +1,23 @@
+{
+    "display": {
+        "title": {
+            "text": "辛苦了"
+        },
+        "description": {
+            "text": "可能...有點太難了?"
+        },
+        "icon": {
+            "item": "paper"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+            }
+        },
+    "parent": "ad:root"
+    }

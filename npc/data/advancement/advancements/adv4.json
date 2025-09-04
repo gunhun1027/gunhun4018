@@ -1,0 +1,27 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:player_interacted_with_entity",
+            "conditions": {
+                "item": {
+                    "item": "minecraft:carrot_on_a_stick",
+                    "nbt": "{CustomModelData:1002}"
+                },
+                "entity": {
+                    "type": "minecraft:villager",
+                    "nbt": "{Tags:['NPC']}"
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "1"
+        ]
+    ],
+    "rewards": {
+        "function": "npc:detect"
+    },
+    "parent": "advancement:root"
+}

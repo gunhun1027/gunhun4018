@@ -1,0 +1,74 @@
+
+execute as @e[tag=n_002] at @s run effect give @a[distance=..5,level=..14] minecraft:regeneration 3 4 true
+execute as @e[tag=n_002] at @s run effect give @a[distance=..5,level=15..] minecraft:regeneration 3 5 true
+
+execute if score n_002 time matches 1 run execute as @e[tag=n_002] at @s run particle minecraft:note ~ ~2 ~ 1 1 1 0.5 1
+execute if score n_002 time matches 20 run execute as @e[tag=n_002] at @s run particle minecraft:note ~ ~2 ~ 1 1 1 0.5 1
+execute if score n_002 time matches 40 run execute as @e[tag=n_002] at @s run particle minecraft:note ~ ~2 ~ 1 1 1 0.5 1
+
+scoreboard players add n_002 time 1
+
+execute if score n_002 time matches 1 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-0.498746f],LeftArm:[-51.99339f,49.65186f,-0.1f],RightArm:[-29.06552f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 2 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-0.897492f],LeftArm:[-53.02888f,49.40236f,-0.1f],RightArm:[-29.3582f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 3 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-1.296238f],LeftArm:[-54.06437f,49.15285f,-0.1f],RightArm:[-29.65088f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 4 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-1.694984f],LeftArm:[-55.09985f,48.90334f,-0.1f],RightArm:[-29.94356f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 5 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-2.09373f],LeftArm:[-56.13534f,48.65383f,-0.1f],RightArm:[-30.23624f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 6 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-2.492476f],LeftArm:[-57.17083f,48.40432f,-0.1f],RightArm:[-30.52892f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 7 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-2.891222f],LeftArm:[-58.20632f,48.15482f,-0.1f],RightArm:[-30.82161f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 8 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-3.289968f],LeftArm:[-59.24181f,47.90531f,-0.1f],RightArm:[-31.11429f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 9 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-3.688714f],LeftArm:[-60.27729f,47.6558f,-0.1f],RightArm:[-31.40697f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 10 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-4.08746f],LeftArm:[-61.31278f,47.40629f,-0.1f],RightArm:[-31.69965f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 11 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-4.486206f],LeftArm:[-62.34827f,47.15678f,-0.1f],RightArm:[-31.99233f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 12 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-4.884952f],LeftArm:[-63.38376f,46.90728f,-0.1f],RightArm:[-32.28501f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 13 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-5.283698f],LeftArm:[-62.4962f,47.12114f,-0.1f],RightArm:[-32.57769f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 14 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-5.682444f],LeftArm:[-61.60863f,47.335f,-0.1f],RightArm:[-32.87037f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 15 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-6.08119f],LeftArm:[-60.72107f,47.54887f,-0.1f],RightArm:[-33.16304f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 16 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-6.479936f],LeftArm:[-59.83351f,47.76273f,-0.1f],RightArm:[-33.45572f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 17 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-6.878682f],LeftArm:[-58.94595f,47.97659f,-0.1f],RightArm:[-33.7484f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 18 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-7.277428f],LeftArm:[-58.05839f,48.19046f,-0.1f],RightArm:[-34.04108f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 19 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-7.676174f],LeftArm:[-57.17083f,48.40432f,-0.1f],RightArm:[-34.33376f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 20 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-8.07492f],LeftArm:[-56.28326f,48.61818f,-0.1f],RightArm:[-34.62644f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 21 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-7.091504f],LeftArm:[-55.3957f,48.83205f,-0.1f],RightArm:[-34.91912f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 22 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-6.108088f],LeftArm:[-54.50814f,49.04591f,-0.1f],RightArm:[-35.2118f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 23 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-5.124671f],LeftArm:[-53.62058f,49.25977f,-0.1f],RightArm:[-35.50447f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 24 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-4.141255f],LeftArm:[-52.73302f,49.47364f,-0.1f],RightArm:[-35.79715f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 25 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-3.157839f],LeftArm:[-51.84546f,49.6875f,-0.1f],RightArm:[-36.08983f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 26 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-2.174423f],LeftArm:[-50.95789f,49.90136f,-0.1f],RightArm:[-36.38251f,11.18803f,-21.43053f]}}
+execute if score n_002 time matches 27 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-1.191007f],LeftArm:[-50.407f,48.83592f,-0.1f],RightArm:[-36.32114f,11.77505f,-21.43053f]}}
+execute if score n_002 time matches 28 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-0.2075913f],LeftArm:[-49.8561f,47.77048f,-0.1f],RightArm:[-36.25978f,12.36207f,-21.43053f]}}
+execute if score n_002 time matches 29 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,0.7758247f],LeftArm:[-49.30521f,46.70504f,-0.1f],RightArm:[-36.19841f,12.94909f,-21.43053f]}}
+execute if score n_002 time matches 30 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,1.759241f],LeftArm:[-48.75431f,45.6396f,-0.1f],RightArm:[-36.13704f,13.53611f,-21.43053f]}}
+execute if score n_002 time matches 31 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,2.742657f],LeftArm:[-48.20341f,44.57416f,-0.1f],RightArm:[-36.07568f,14.12313f,-21.43053f]}}
+execute if score n_002 time matches 32 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,3.726073f],LeftArm:[-47.65252f,43.50872f,-0.1f],RightArm:[-36.01431f,14.71016f,-21.43053f]}}
+execute if score n_002 time matches 33 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,4.709489f],LeftArm:[-47.10162f,42.44328f,-0.1f],RightArm:[-35.95294f,15.29718f,-21.43053f]}}
+execute if score n_002 time matches 34 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,5.692905f],LeftArm:[-46.55073f,41.37783f,-0.1f],RightArm:[-35.89157f,15.8842f,-21.43053f]}}
+execute if score n_002 time matches 35 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,6.676321f],LeftArm:[-45.99983f,40.31239f,-0.1f],RightArm:[-35.83021f,16.47122f,-21.43053f]}}
+execute if score n_002 time matches 36 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,7.659737f],LeftArm:[-45.44894f,39.24695f,-0.1f],RightArm:[-35.76884f,17.05824f,-21.43053f]}}
+execute if score n_002 time matches 37 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,8.643153f],LeftArm:[-45.92545f,39.4217f,1.108508f],RightArm:[-35.70747f,17.64526f,-21.43053f]}}
+execute if score n_002 time matches 38 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,9.626569f],LeftArm:[-46.40197f,39.59645f,2.317016f],RightArm:[-35.64611f,18.23228f,-21.43053f]}}
+execute if score n_002 time matches 39 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,10.60998f],LeftArm:[-46.87849f,39.77121f,3.525524f],RightArm:[-35.58474f,18.8193f,-21.43053f]}}
+execute if score n_002 time matches 40 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,11.5934f],LeftArm:[-47.355f,39.94596f,4.734032f],RightArm:[-35.52337f,19.40632f,-21.43053f]}}
+execute if score n_002 time matches 41 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,10.94377f],LeftArm:[-47.83152f,40.12071f,5.94254f],RightArm:[-35.46201f,19.99334f,-21.43053f]}}
+execute if score n_002 time matches 42 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,10.29413f],LeftArm:[-48.30804f,40.29546f,7.151048f],RightArm:[-35.40064f,20.58036f,-21.43053f]}}
+execute if score n_002 time matches 43 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,9.6445f],LeftArm:[-48.78455f,40.47021f,8.359555f],RightArm:[-35.33927f,21.16739f,-21.43053f]}}
+execute if score n_002 time matches 44 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,8.994866f],LeftArm:[-49.26107f,40.64496f,9.568063f],RightArm:[-35.2779f,21.75441f,-21.43053f]}}
+execute if score n_002 time matches 45 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,8.345233f],LeftArm:[-49.73759f,40.81971f,10.77657f],RightArm:[-35.21654f,22.34143f,-21.43053f]}}
+execute if score n_002 time matches 46 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,7.6956f],LeftArm:[-50.2141f,40.99446f,11.98508f],RightArm:[-35.15517f,22.92845f,-21.43053f]}}
+execute if score n_002 time matches 47 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,7.045966f],LeftArm:[-50.27608f,41.73671f,10.97799f],RightArm:[-34.62331f,21.95008f,-21.43053f]}}
+execute if score n_002 time matches 48 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,6.396333f],LeftArm:[-50.33807f,42.47895f,9.970899f],RightArm:[-34.09145f,20.97171f,-21.43053f]}}
+execute if score n_002 time matches 49 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,5.746699f],LeftArm:[-50.40005f,43.22119f,8.963809f],RightArm:[-33.55959f,19.99334f,-21.43053f]}}
+execute if score n_002 time matches 50 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,5.097066f],LeftArm:[-50.46203f,43.96343f,7.956719f],RightArm:[-33.02773f,19.01497f,-21.43053f]}}
+execute if score n_002 time matches 51 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,4.447433f],LeftArm:[-50.52401f,44.70567f,6.94963f],RightArm:[-32.49587f,18.0366f,-21.43053f]}}
+execute if score n_002 time matches 52 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,3.797799f],LeftArm:[-50.58599f,45.44791f,5.94254f],RightArm:[-31.96401f,17.05824f,-21.43053f]}}
+execute if score n_002 time matches 53 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,3.148166f],LeftArm:[-50.64797f,46.19015f,4.935451f],RightArm:[-31.43215f,16.07987f,-21.43053f]}}
+execute if score n_002 time matches 54 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,2.498532f],LeftArm:[-50.70995f,46.93239f,3.928361f],RightArm:[-30.90029f,15.1015f,-21.43053f]}}
+execute if score n_002 time matches 55 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,1.848899f],LeftArm:[-50.77193f,47.67463f,2.921271f],RightArm:[-30.36843f,14.12313f,-21.43053f]}}
+execute if score n_002 time matches 56 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,1.199266f],LeftArm:[-50.83392f,48.41687f,1.914181f],RightArm:[-29.83657f,13.14476f,-21.43053f]}}
+execute if score n_002 time matches 57 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,0.5496324f],LeftArm:[-50.8959f,49.15911f,0.9070912f],RightArm:[-29.30471f,12.1664f,-21.43053f]}}
+execute if score n_002 time matches 58 run data merge entity @e[tag=n_002,limit=1,type=armor_stand] {Rotation:[90f,0f],Pose:{Head:[9.02437f,-0.1f,-0.100001f],LeftArm:[-50.95788f,49.90136f,-0.09999862f],RightArm:[-28.77285f,11.18803f,-21.43053f]}}
+
+execute if score n_002 time matches ..58 run data merge entity @e[tag=n_002,tag=down,limit=1,type=armor_stand] {Rotation:[90f,0f]}
+
+execute if score n_002 time matches 58.. run scoreboard players set n_002 time 0
+
+execute if score n_002 time matches 58.. run schedule clear npc:ani/music

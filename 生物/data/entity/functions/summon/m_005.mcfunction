@@ -1,0 +1,2 @@
+
+summon zombie ~ ~ ~ {Tags:["mon"],HandDropChances:[0f,0f],ArmorDropChances:[0f,0f,0f,0f],HandItems:[{},{id:"iron_sword",Count:1b}],ArmorItems:[{},{},{},{id:"golden_shovel",Unbreakable:1b,tag:{CustomModelData:1002},Count:1b}],Tags:["mon"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l維京海盜","color":"aqua"}]',Health:20f,Attributes:[{Name:generic.max_health,Base:20f},{Name:generic.attack_damage,Base:10},{Name:generic.movement_speed,Base:0.3f}],DeathLootTable:"loot:mobs/m_005"}

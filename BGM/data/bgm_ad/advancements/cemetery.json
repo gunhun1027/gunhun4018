@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "墓園"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "golden_shovel",
+            "nbt":"{CustomModelData:1003}"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":209,
+						"max":561
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":180,
+						"max":227
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "bgm:cemetery"
+    },
+    "parent": "bgm_ad:root"
+}

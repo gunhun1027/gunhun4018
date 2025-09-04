@@ -1,0 +1,2 @@
+
+summon magma_cube ~ ~ ~ {Tags:["mon"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l炎石","color":"aqua"}]',Health:15f,Attributes:[{Name:generic.max_health,Base:15f},{Name:generic.attack_damage,Base:20},{Name:generic.movement_speed,Base:0.4f}],DeathLootTable:"loot:mobs/m_014"}

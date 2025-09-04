@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "失控的魔力",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "stone"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-1095,
+						"max":-1043
+					},
+					"y":{
+						"min":222,
+						"max":256
+					},
+					"z":{
+						"min":-49,
+						"max":4
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/3/336"
+    },
+    "parent": "dark_tower:10"
+}

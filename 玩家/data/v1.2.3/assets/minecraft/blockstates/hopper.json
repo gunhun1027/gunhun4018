@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "facing=down": { "model": "block/hopper" },
+        "facing=north": { "model": "block/cooking_pot" },
+        "facing=south": { "model": "block/pot"},
+        "facing=west": { "model": "block/hopper_side", "y": 270 },
+        "facing=east": { "model": "block/hopper_side", "y": 90 }
+    }
+}

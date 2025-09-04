@@ -1,0 +1,60 @@
+{
+    "display": {
+        "title": {
+            "text": "學術研究"
+        },
+        "description": {
+            "text": "擊敗漁村附近的所有敵對生物"
+        },
+        "icon": {
+            "item": "iron_sword"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "2": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:wolf"
+                }
+            }
+        },
+        "3": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:polar_bear"
+                }
+            }
+        },
+        "4": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:zoglin"
+                }
+            }
+        },
+        "5": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:slime"
+                }
+            }
+        },
+        "6": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:skeleton"
+                }
+            }
+        }
+    },
+    "parent": "ad:root"
+    }

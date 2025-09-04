@@ -1,0 +1,42 @@
+{
+    "display": {
+        "title": {
+            "text": "黑塔"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "soul_campfire"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-1035,
+						"max":-779
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":-93,
+						"max":64
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "bgm:dark_tower"
+    },
+    "parent": "bgm_ad:root"
+}

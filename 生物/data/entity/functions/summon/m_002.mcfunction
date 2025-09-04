@@ -1,0 +1,2 @@
+
+summon sheep ~ ~ ~ {Tags:["mon"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l綿羊","color":"white"}]',Health:6f,Attributes:[{Name:generic.max_health,Base:6f},{Name:generic.attack_damage,Base:0},{Name:generic.movement_speed,Base:0.3f}],DeathLootTable:"loot:mobs/m_002"}

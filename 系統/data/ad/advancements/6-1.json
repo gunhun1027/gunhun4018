@@ -1,0 +1,23 @@
+{
+    "display": {
+        "title": {
+            "text": "鑽石"
+        },
+        "description": {
+            "text": "挑戰自我"
+        },
+        "icon": {
+            "item": "diamond"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+            }
+        },
+    "parent": "ad:root"
+    }

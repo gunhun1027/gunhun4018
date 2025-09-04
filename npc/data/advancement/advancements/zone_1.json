@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "所在地 - 漁村",
+            "color": "white"
+        },
+        "description": {
+            "text": "純樸小村"
+        },
+        "icon": {
+            "item": "cod"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-44,
+						"max":158
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":65,
+						"max":222
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "system:zone_1"
+    },
+    "parent": "advancement:root"
+}

@@ -1,0 +1,42 @@
+{
+    "display": {
+        "title": {
+            "text": "等待房"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "barrier"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":106,
+						"max":152
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":942,
+						"max":984
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "bgm:wait_room"
+    },
+    "parent": "bgm_ad:root"
+}

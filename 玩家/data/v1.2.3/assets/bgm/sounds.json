@@ -1,0 +1,227 @@
+{
+	"clearance": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/clearance",
+				"stream": true
+			}
+		]
+	},
+	"high_fight": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/high_fight",
+				"stream": true
+			}
+		]
+	},
+	"moving": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/moving",
+				"stream": true
+			}
+		]
+	},
+	"never_fight": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/never_fight",
+				"stream": true
+			}
+		]
+	},
+	"slowy_sad": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/slowy_sad",
+				"stream": true
+			}
+		]
+	},
+	"stimulate": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/stimulate",
+				"stream": true
+			}
+		]
+	},
+	"suspense": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/suspense",
+				"stream": true
+			}
+		]
+	},
+	"harunohi": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/harunohi",
+				"stream": true
+			}
+		]
+	},
+	"q": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "sound/q",
+				"stream": true
+			}
+		]
+	},
+	"r": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "sound/r",
+				"stream": true
+			}
+		]
+	},
+	"001": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "sound/001",
+				"stream": true
+			}
+		]
+	},
+	"002": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "sound/002",
+				"stream": true
+			}
+		]
+	},
+	"003": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "sound/003",
+				"stream": true
+			}
+		]
+	},
+	"004": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "sound/004",
+				"stream": true
+			}
+		]
+	},
+	"boss2": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/boss2",
+				"stream": true
+			}
+		]
+	},
+	"dark_island": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/dark_island",
+				"stream": true
+			}
+		]
+	},
+	"dark_tower": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/dark_tower",
+				"stream": true
+			}
+		]
+	},
+	"end": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/end",
+				"stream": true
+			}
+		]
+	},
+	"forst": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/forst",
+				"stream": true
+			}
+		]
+	},
+	"peace": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/peace",
+				"stream": true
+			}
+		]
+	},
+	"pirate": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/pirate",
+				"stream": true
+			}
+		]
+	},
+	"pirate_2": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/pirate_2",
+				"stream": true
+			}
+		]
+	},
+	"start": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/start",
+				"stream": true
+			}
+		]
+	},
+	"village_bad": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/village_bad",
+				"stream": true
+			}
+		]
+	},
+	"village_good": {
+		"category": "music",
+		"sounds": [
+			{
+				"name": "bgm/village_good",
+				"stream": true
+			}
+		]
+	}
+}

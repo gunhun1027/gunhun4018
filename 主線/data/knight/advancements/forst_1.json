@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "拯救伐伐伐伐伐伐木工",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "iron_axe"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":106,
+						"max":133
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":84,
+						"max":133
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/2/210"
+    },
+    "parent": "advancement:root"
+}

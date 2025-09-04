@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "到達"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "minecraft:golden_shovel",
+            "nbt":"{CustomModelData:1003}"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":209,
+						"max":561
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":180,
+						"max":227
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "branch:trigger/2/210_end"
+    },
+    "parent": "branch_ad:201"
+}

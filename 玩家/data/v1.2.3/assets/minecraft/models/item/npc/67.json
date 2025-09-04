@@ -1,0 +1,57 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "npc/fish"
+	},
+	"elements": [
+		{
+			"name": "left-hand",
+			"from": [12, 11, 6],
+			"to": [15, 23, 10],
+			"rotation": {"angle": 0, "axis": "x", "origin": [12, 21.5, 8]},
+			"faces": {
+				"north": {"uv": [10.75, 13, 11.5, 16], "texture": "#0"},
+				"east": {"uv": [9.75, 13, 10.75, 16], "texture": "#0"},
+				"south": {"uv": [9, 13, 9.75, 16], "texture": "#0"},
+				"west": {"uv": [8, 13, 9, 16], "texture": "#0"},
+				"up": {"uv": [9, 12, 9.5, 13], "texture": "#0"},
+				"down": {"uv": [9.75, 12, 10.5, 13], "texture": "#0"}
+			}
+		},
+		{
+			"name": "out-left-hand",
+			"from": [11.9, 10.5, 5.9],
+			"to": [15.1, 23.5, 10.1],
+			"rotation": {"angle": 0, "axis": "x", "origin": [12, 21.5, 8]},
+			"faces": {
+				"north": {"uv": [14.75, 13, 15.5, 16], "texture": "#0"},
+				"east": {"uv": [13.75, 13, 14.75, 16], "texture": "#0"},
+				"south": {"uv": [13, 13, 13.75, 16], "texture": "#0"},
+				"west": {"uv": [12, 13, 13, 16], "texture": "#0"},
+				"up": {"uv": [13, 12, 13.5, 13], "texture": "#0"},
+				"down": {"uv": [12, 12, 13, 13], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [90, -180, 0],
+			"translation": [-6, -2, -3.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [90, -180, 0],
+			"translation": [-6, -2, -3.5]
+		},
+		"firstperson_righthand": {
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"head": {
+			"rotation": [0, 180, 0],
+			"translation": [0, -31, 0],
+			"scale": [1.6, 1.6, 1.6]
+		}
+	}
+}

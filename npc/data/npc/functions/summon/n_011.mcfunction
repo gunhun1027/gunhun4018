@@ -1,0 +1,5 @@
+
+
+summon villager ~ ~5 ~ {NoAI:1b,Silent:1,VillagerData:{level:5,profession:"minecraft:nitwit"},Offers:{Recipes:[]},CustomNameVisible:0,CustomName:'{"text":"騎士導師"}',Tags:["n_011","NPC","click"]}
+summon armor_stand ~ ~5 ~ {DisabledSlots:16191,Pose:{RightArm:[0f,0f,0f],LeftArm:[0f,0f,0f]},Rotation:[0f],Invisible:1b,Invulnerable:1b,PersistenceRequired:1b,NoGravity:1b,ShowArms:1b,ArmorItems:[{},{},{},{id:"golden_shovel",tag:{CustomModelData:41},Count:1b}],HandItems:[{id:"golden_shovel",tag:{CustomModelData:42},Count:1b},{id:"golden_shovel",tag:{CustomModelData:43},Count:1b}],Tags:["upper","n_011","NPC"]}
+summon armor_stand ~ ~5 ~ {DisabledSlots:16191,Pose:{RightArm:[0f,0f,0f],LeftArm:[0f,0f,0f]},Rotation:[0f],Invisible:1b,Invulnerable:1b,PersistenceRequired:1b,NoGravity:1b,ShowArms:1b,ArmorItems:[{},{},{},{id:"golden_shovel",tag:{CustomModelData:44},Count:1b}],HandItems:[{id:"golden_shovel",tag:{CustomModelData:45},Count:1b},{id:"golden_shovel",tag:{CustomModelData:46},Count:1b}],Tags:["down","n_011","NPC"]}

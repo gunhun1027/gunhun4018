@@ -1,0 +1,42 @@
+{
+    "display": {
+        "title": {
+            "text": "骷髏副本"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "skeleton_skull"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":18,
+						"max":81
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":-35,
+						"max":27
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "bgm:skeleton"
+    },
+    "parent": "bgm_ad:root"
+}

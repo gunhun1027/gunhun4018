@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "危機四伏",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "iron_axe"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-864,
+						"max":-842
+					},
+					"y":{
+						"min":200,
+						"max":256
+					},
+					"z":{
+						"min":-37,
+						"max":-16
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/3/324"
+    },
+    "parent": "dark_tower:6"
+}

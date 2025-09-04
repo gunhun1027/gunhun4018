@@ -1,0 +1,23 @@
+{
+    "display": {
+        "title": {
+            "text": "支線任務"
+        },
+        "description": {
+            "text": "漁村上的奇聞軼事"
+        },
+        "icon": {
+            "item": "barrier"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true,
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location"
+        }
+    }
+}

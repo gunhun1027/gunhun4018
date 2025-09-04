@@ -1,0 +1,42 @@
+{
+    "display": {
+        "title": {
+            "text": "黑暗大陸"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "ender_eye"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-507,
+						"max":-370
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":11,
+						"max":167
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "bgm:dark_island"
+    },
+    "parent": "bgm_ad:root"
+}

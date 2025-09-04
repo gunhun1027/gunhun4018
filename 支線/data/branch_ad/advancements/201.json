@@ -1,0 +1,24 @@
+{
+    "display": {
+        "title": {
+            "text": "悼念"
+        },
+        "description": {
+            "text": "鐵匠似乎需要幫助。"
+        },
+        "icon": {
+            "item": "minecraft:carrot_on_a_stick",
+            "nbt":"{CustomModelData:1008}"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+    }
+    },
+    "parent": "branch_ad:root"
+}

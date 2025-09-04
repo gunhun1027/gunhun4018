@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "開場"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "warped_fungus_on_a_stick",
+            "nbt": "{CustomModelData:2}"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": true
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":86,
+						"max":153
+					},
+					"y":{
+						"min":0,
+						"max":256
+					},
+					"z":{
+						"min":882,
+						"max":935
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "bgm:start"
+    },
+    "parent": "bgm_ad:root"
+}

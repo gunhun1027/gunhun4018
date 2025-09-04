@@ -1,0 +1,2 @@
+
+summon husk ~ ~ ~ {HandDropChances:[0f,0f],ArmorDropChances:[0f,0f,0f,0f],HandItems:[{id:"shield",tag:{CustomModelData:2},Count:1b},{id:"iron_axe",Count:1b}],ArmorItems:[{},{},{},{id:"golden_shovel",Unbreakable:1,tag:{CustomModelData:1002},Count:1b}],Tags:["mon"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l維京鬥士","color":"gold"}]',Health:25f,Attributes:[{Name:generic.max_health,Base:25f},{Name:generic.attack_damage,Base:20},{Name:generic.movement_speed,Base:0.35f}],DeathLootTable:"loot:mobs/m_006"}

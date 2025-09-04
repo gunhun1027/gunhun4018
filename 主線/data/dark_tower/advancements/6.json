@@ -1,0 +1,43 @@
+{
+    "display": {
+        "title": {
+            "text": "火光",
+            "color": "white"
+        },
+        "description": {
+            "text": ""
+        },
+        "icon": {
+            "item": "torch"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "position": {
+                    "x":{
+						"min":-836,
+						"max":-801
+					},
+					"y":{
+						"min":200,
+						"max":256
+					},
+					"z":{
+						"min":-31,
+						"max":-21
+					}
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "chapter:trigger/3/321"
+    },
+    "parent": "dark_tower:5"
+}

@@ -1,0 +1,27 @@
+	{	
+	"credit": "Made By DreamCity",
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "item/carrot"
+    },
+        "overrides": [
+                {"predicate": {"custom_model_data":1}, "model": "item/cmd/bear_meat"},
+				{"predicate": {"custom_model_data":2}, "model": "item/mutton"},
+				{"predicate": {"custom_model_data":3}, "model": "item/beef"},
+				{"predicate": {"custom_model_data":4}, "model": "item/carrot"},
+				{"predicate": {"custom_model_data":5}, "model": "item/porkchop"},
+				{"predicate": {"custom_model_data":6}, "model": "item/cmd/salmon"},
+				{"predicate": {"custom_model_data":7}, "model": "item/cmd/cod"},
+				{"predicate": {"custom_model_data":8}, "model": "item/cmd/haddock"},
+				{"predicate": {"custom_model_data":9}, "model": "item/cmd/sea_bass"},
+				{"predicate": {"custom_model_data":10}, "model": "item/cmd/trout"},
+				{"predicate": {"custom_model_data":11}, "model": "item/cmd/honey"},
+				{"predicate": {"custom_model_data":12}, "model": "item/rabbit"},
+				{"predicate": {"custom_model_data":13}, "model": "item/"},
+				{"predicate": {"custom_model_data":14}, "model": "item/"},
+				{"predicate": {"custom_model_data":15}, "model": "item/"},
+				{"predicate": {"custom_model_data":16}, "model": "item/"},
+				{"predicate": {"custom_model_data":17}, "model": "item/"},
+				{"predicate": {"custom_model_data":18}, "model": "item/"}
+				]	
+}

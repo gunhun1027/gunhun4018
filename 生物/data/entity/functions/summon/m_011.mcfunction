@@ -1,0 +1,2 @@
+
+summon bee ~ ~ ~ {Tags:["mon"],CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l蜜蜂","color":"white"}]',Health:8f,Attributes:[{Name:generic.max_health,Base:8f},{Name:generic.attack_damage,Base:3},{Name:generic.movement_speed,Base:0.3f}],DeathLootTable:"loot:mobs/m_011"}

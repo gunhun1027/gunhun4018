@@ -1,0 +1,23 @@
+{
+    "display": {
+        "title": {
+            "text": "不錯喔"
+        },
+        "description": {
+            "text": "嘗試到達 15 級"
+        },
+        "icon": {
+            "item": "experience_bottle"
+        },
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "1": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "ad:root"
+    }

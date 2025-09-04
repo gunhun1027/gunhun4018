@@ -1,0 +1,16 @@
+	{	
+	"credit": "Made By DreamCity",
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "item/paper"
+    },
+        "overrides": [
+                {"predicate": {"custom_model_data":1}, "model": "item/cmd/silver_coin"},
+				{"predicate": {"custom_model_data":2}, "model": "item/cmd/golden_coin"},
+				{"predicate": {"custom_model_data":3}, "model": "item/cmd/stone_cat"},
+				{"predicate": {"custom_model_data":4}, "model": "item/cmd/magic_slate"},
+				{"predicate": {"custom_model_data":5}, "model": "item/cmd/magic_slate"},
+				{"predicate": {"custom_model_data":6}, "model": "block/carrots_stage3"},
+				{"predicate": {"custom_model_data":7}, "model": "block/potato_stage3"}
+				]	
+}

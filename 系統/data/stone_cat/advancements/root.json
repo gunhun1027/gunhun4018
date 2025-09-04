@@ -1,0 +1,24 @@
+{
+    "display": {
+        "title": {
+            "text": "石頭貓咪"
+        },
+        "description": {
+            "text": "嘗試找到所有的貓咪吧！"
+        },
+        "icon": {
+            "item": "paper",
+            "nbt": "{CustomModelData:3}"
+        },
+        "frame": "task",
+        "show_toast": false,
+        "announce_to_chat": false,
+        "hidden": false,
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+"criteria": {
+    "1": {
+        "trigger": "minecraft:impossible"
+    }
+}
+}

@@ -1,0 +1,3 @@
+
+tellraw @s ["",{"text":"\n\n╒\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801╕\n"},{"text":"\n§f▶§2認識夢想之都","clickEvent":{"action":"open_url","value":"https://www.dreamcity.studio"}},{"text":"\n\n§f▶§2留下你的遊玩心得\n","clickEvent":{"action":"open_url","value":"https://go.dreamcity.studio/experience"}},{"text":"\n§f▶§2加入夢都Discord討論區","clickEvent":{"action":"open_url","value":"https://discord.gg/EuxUsbXc"}},{"text":"\n\n"},{"text":"§f▶§2關注粉專獲得最新動態","clickEvent":{"action":"open_url","value":"https://www.facebook.com/dreamcity26481414/?ref=page_internal"}},{"text":"\n\n╘\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801═\uF801╛\n"}]
+

@@ -1,0 +1,1 @@
+summon rabbit ~ ~ ~ {RabbitType:1,Tags:["mon"],DeathLootTable:"loot:mobs/m_016",CustomNameVisible:1,CustomName:'[{"text":"","italic":false},{"text":"§l兔乃","color":"red"}]',Health:5f,Attributes:[{Name:generic.max_health,Base:5f},{Name:generic.attack_damage,Base:0},{Name:generic.movement_speed,Base:0.5f}],DeathLootTable:"loot:mobs/m_016"}
